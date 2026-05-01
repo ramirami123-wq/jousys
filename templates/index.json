@@ -58,49 +58,6 @@
         "padding_bottom": 36
       }
     },
-    "rich-text-0": {
-      "type": "rich-text",
-      "blocks": {
-        "heading": {
-          "type": "heading",
-          "settings": {
-            "heading": "Talk about your brand",
-            "heading_size": "h1",
-            "heading_tag": "h2"
-          }
-        },
-        "text": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Share ✨ information ✨ about your brand with your customers 😄. You can also highlight text and use emoji to make certain words stand out.</p>",
-            "text_size": "typeset3",
-            "secondary_color": false,
-            "highlight_phrases": "highlight\nuse emoji",
-            "highlight_style": "circle"
-          }
-        }
-      },
-      "block_order": [
-        "heading",
-        "text"
-      ],
-      "settings": {
-        "text_alignment": "center",
-        "mobile_text_alignment": "left",
-        "horizontal_content": false,
-        "narrow": true,
-        "show_divider": false,
-        "use_custom_colors": true,
-        "colors_button_label": "#ffffff",
-        "colors_button_background": "#1a1b18",
-        "colors_text": "#212326",
-        "colors_background": "#ffffff",
-        "colors_highlight": "#ffb503",
-        "gradient_background": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "bb3256b3-d2cb-467c-9f00-82cda1259a63": {
       "type": "option-table",
       "blocks": {
@@ -1307,73 +1264,6 @@
         "padding_bottom": 0
       }
     },
-    "scrolling-promotion": {
-      "type": "scrolling-promotion",
-      "blocks": {
-        "image-0": {
-          "type": "image",
-          "settings": {
-            "height": 160,
-            "link": ""
-          }
-        },
-        "image-1": {
-          "type": "image",
-          "settings": {
-            "height": 160,
-            "link": ""
-          }
-        },
-        "image-2": {
-          "type": "image",
-          "settings": {
-            "height": 160,
-            "link": ""
-          }
-        },
-        "image-3": {
-          "type": "image",
-          "settings": {
-            "height": 160,
-            "link": ""
-          }
-        },
-        "image-4": {
-          "type": "image",
-          "settings": {
-            "height": 160,
-            "link": ""
-          }
-        },
-        "image-5": {
-          "type": "image",
-          "settings": {
-            "height": 160,
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "image-0",
-        "image-1",
-        "image-2",
-        "image-3",
-        "image-4",
-        "image-5"
-      ],
-      "settings": {
-        "direction": "left",
-        "speed": 1.2,
-        "show_divider": false,
-        "use_custom_colors": false,
-        "colors_icon": "#ffffff",
-        "colors_text": "#1a1b18",
-        "colors_background": "#ffffff",
-        "gradient_background": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "map": {
       "type": "map",
       "blocks": {
@@ -1431,11 +1321,78 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "scrolling_promotion_mECdAc": {
+      "type": "scrolling-promotion",
+      "blocks": {
+        "announcement_3qHg39": {
+          "type": "announcement",
+          "settings": {
+            "icon": "none",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "text": "✨ FREE SHIPPING ON ORDERS OVER $40",
+            "text_size": 20,
+            "link": ""
+          }
+        },
+        "announcement_QeDtHj": {
+          "type": "announcement",
+          "settings": {
+            "icon": "none",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "text": "🩷 100% AUTHENTIC PRODUCTS",
+            "text_size": 20,
+            "link": ""
+          }
+        },
+        "announcement_e3EitK": {
+          "type": "announcement",
+          "settings": {
+            "icon": "none",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "text": "💳 SECURE CHECKOUT",
+            "text_size": 20,
+            "link": ""
+          }
+        },
+        "announcement_U8FWeD": {
+          "type": "announcement",
+          "settings": {
+            "icon": "none",
+            "icon_size": "medium",
+            "custom_icon": "",
+            "text": "📦 FAST DELIVERY · 30-DAY RETURNS",
+            "text_size": 20,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_3qHg39",
+        "announcement_QeDtHj",
+        "announcement_e3EitK",
+        "announcement_U8FWeD"
+      ],
+      "name": "t:sections.scrolling-promotion.presets.name",
+      "settings": {
+        "direction": "left",
+        "speed": 1.6,
+        "show_divider": false,
+        "use_custom_colors": false,
+        "colors_icon": "#ffffff",
+        "colors_text": "#1a1b18",
+        "colors_background": "#ffffff",
+        "gradient_background": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "slideshow",
-    "rich-text-0",
     "bb3256b3-d2cb-467c-9f00-82cda1259a63",
     "reveal-banner",
     "guarantees",
@@ -1454,7 +1411,7 @@
     "testimonials",
     "rich-text-1",
     "gallery",
-    "scrolling-promotion",
-    "map"
+    "map",
+    "scrolling_promotion_mECdAc"
   ]
 }
